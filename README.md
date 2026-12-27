@@ -12,28 +12,28 @@
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-6d5ef5?style=flat-square" alt="License: MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-0EA5E9?style=flat-square" alt="License: MIT"></a>
 </p>
 
 <p>
-  <a href="https://tanveer-v1-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Live_app-6d5ef5?style=for-the-badge&logo=netlify&logoColor=white" alt="Live app"></a>
+  <a href="https://tanveer-v1-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Live_app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Live app"></a>
 </p>
 
 <a href="https://tanveer-v1-portfolio.netlify.app/"><img src="docs/images/og.png" alt="V1 Portfolio: Web developer and designer portfolio without frameworks" width="100%"></a>
 
 <p>
-  <a href="#features"><img src="https://api.iconify.design/lucide/sparkles.svg?color=%236d5ef5" width="14" height="14" alt=""> Features</a> ·
-  <a href="#setup"><img src="https://api.iconify.design/lucide/rocket.svg?color=%236d5ef5" width="14" height="14" alt=""> Setup</a> ·
-  <a href="#structure"><img src="https://api.iconify.design/lucide/folder-tree.svg?color=%236d5ef5" width="14" height="14" alt=""> Structure</a> ·
-  <a href="#case-study"><img src="https://api.iconify.design/lucide/book-open.svg?color=%236d5ef5" width="14" height="14" alt=""> Case study</a> ·
-  <a href="#learnings"><img src="https://api.iconify.design/lucide/lightbulb.svg?color=%236d5ef5" width="14" height="14" alt=""> Learnings</a>
+  <a href="#features"><img src="https://api.iconify.design/lucide/sparkles.svg?color=%23F59E0B" width="14" height="14" alt=""> Features</a> ·
+  <a href="#setup"><img src="https://api.iconify.design/lucide/rocket.svg?color=%23EF4444" width="14" height="14" alt=""> Setup</a> ·
+  <a href="#structure"><img src="https://api.iconify.design/lucide/folder-tree.svg?color=%230EA5E9" width="14" height="14" alt=""> Structure</a> ·
+  <a href="#case-study"><img src="https://api.iconify.design/lucide/book-open.svg?color=%2310B981" width="14" height="14" alt=""> Case study</a> ·
+  <a href="#learnings"><img src="https://api.iconify.design/lucide/lightbulb.svg?color=%23F97316" width="14" height="14" alt=""> Learnings</a>
 </p>
 
 </div>
 
 <a id="overview"></a>
 
-## <img src="https://api.iconify.design/lucide/info.svg?color=%236d5ef5" width="22" height="22" alt=""> Overview
+## <img src="https://api.iconify.design/lucide/info.svg?color=%230EA5E9" width="22" height="22" alt=""> Overview
 
 **Problem:** Visitors need to see who Muhammad Tanveer Abbas is, what he builds, and how to reach him, quickly, on any device.
 
@@ -44,23 +44,23 @@
 
 <a id="features"></a>
 
-## <img src="https://api.iconify.design/lucide/sparkles.svg?color=%236d5ef5" width="22" height="22" alt=""> Features
+## <img src="https://api.iconify.design/lucide/sparkles.svg?color=%23F59E0B" width="22" height="22" alt=""> Features
 
 | Feature | What you can do | What you get |
 |---|---|---|
-| <img src="https://api.iconify.design/lucide/sun-moon.svg?color=%236d5ef5" width="14" height="14" alt=""> **Theme toggle** | Switch between dark and light | The choice is saved in localStorage and a cookie, and follows you across pages and open tabs |
-| <img src="https://api.iconify.design/lucide/menu.svg?color=%236d5ef5" width="14" height="14" alt=""> **Mobile menu** | Open the menu on a small screen | A mini menu that closes on link click or outside tap |
-| <img src="https://api.iconify.design/lucide/mouse-pointer-2.svg?color=%236d5ef5" width="14" height="14" alt=""> **Smooth anchors** | Jump to Intro, Expertise or Contact | Native CSS smooth scrolling with a fixed-header offset, instant for reduced-motion users |
-| <img src="https://api.iconify.design/lucide/zap.svg?color=%236d5ef5" width="14" height="14" alt=""> **Zero build step** | Open index.html or serve the folder | The site runs with no install, no bundler and no dependencies |
-| <img src="https://api.iconify.design/lucide/layout-grid.svg?color=%236d5ef5" width="14" height="14" alt=""> **Projects page** | Browse four project cards | Each card shows stack tags, a live preview link and a GitHub link |
-| <img src="https://api.iconify.design/lucide/search.svg?color=%236d5ef5" width="14" height="14" alt=""> **Share-ready metadata** | Paste a link anywhere | Canonical, Open Graph and X tags, JSON-LD, sitemap.xml, robots.txt and llms.txt |
-| <img src="https://api.iconify.design/lucide/smartphone.svg?color=%236d5ef5" width="14" height="14" alt=""> **Installable manifest** | Add the site to a home screen | site.webmanifest with 32, 192 and 512 pixel icons and theme colors |
-| <img src="https://api.iconify.design/lucide/monitor-smartphone.svg?color=%236d5ef5" width="14" height="14" alt=""> **Responsive layout** | Read on a phone, tablet or desktop | Fluid sections, a fixed header and 44 pixel touch targets |
-| <img src="https://api.iconify.design/lucide/unlink.svg?color=%236d5ef5" width="14" height="14" alt=""> **404 page** | Open a missing address | A styled not found page with a real 404 status, two ways back, and noindex |
+| <img src="https://api.iconify.design/lucide/sun-moon.svg?color=%23F59E0B" width="14" height="14" alt=""> **Theme toggle** | Switch between dark and light | The choice is saved in localStorage and a cookie, and follows you across pages and open tabs |
+| <img src="https://api.iconify.design/lucide/menu.svg?color=%230EA5E9" width="14" height="14" alt=""> **Mobile menu** | Open the menu on a small screen | A mini menu that closes on link click or outside tap |
+| <img src="https://api.iconify.design/lucide/mouse-pointer-2.svg?color=%2310B981" width="14" height="14" alt=""> **Smooth anchors** | Jump to Intro, Expertise or Contact | Native CSS smooth scrolling with a fixed-header offset, instant for reduced-motion users |
+| <img src="https://api.iconify.design/lucide/zap.svg?color=%23F97316" width="14" height="14" alt=""> **Zero build step** | Open index.html or serve the folder | The site runs with no install, no bundler and no dependencies |
+| <img src="https://api.iconify.design/lucide/layout-grid.svg?color=%2306B6D4" width="14" height="14" alt=""> **Projects page** | Browse four project cards | Each card shows stack tags, a live preview link and a GitHub link |
+| <img src="https://api.iconify.design/lucide/search.svg?color=%233B82F6" width="14" height="14" alt=""> **Share-ready metadata** | Paste a link anywhere | Canonical, Open Graph and X tags, JSON-LD, sitemap.xml, robots.txt and llms.txt |
+| <img src="https://api.iconify.design/lucide/smartphone.svg?color=%2314B8A6" width="14" height="14" alt=""> **Installable manifest** | Add the site to a home screen | site.webmanifest with 32, 192 and 512 pixel icons and theme colors |
+| <img src="https://api.iconify.design/lucide/monitor-smartphone.svg?color=%2322C55E" width="14" height="14" alt=""> **Responsive layout** | Read on a phone, tablet or desktop | Fluid sections, a fixed header and 44 pixel touch targets |
+| <img src="https://api.iconify.design/lucide/unlink.svg?color=%23EF4444" width="14" height="14" alt=""> **404 page** | Open a missing address | A styled not found page with a real 404 status, two ways back, and noindex |
 
 <a id="setup"></a>
 
-## <img src="https://api.iconify.design/lucide/rocket.svg?color=%236d5ef5" width="22" height="22" alt=""> Setup
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%23EF4444" width="22" height="22" alt=""> Setup
 
 **You need:** a modern browser, plus Python 3 or Node.js if you want to serve the folder locally.
 
@@ -102,7 +102,7 @@ There is no build, lint, typecheck or test command to run.
 
 <a id="usage"></a>
 
-## <img src="https://api.iconify.design/lucide/mouse-pointer-click.svg?color=%236d5ef5" width="22" height="22" alt=""> Usage
+## <img src="https://api.iconify.design/lucide/mouse-pointer-click.svg?color=%2310B981" width="22" height="22" alt=""> Usage
 
 1. Open the live site or index.html.
 2. Move through the page with the header links: Intro, Expertise, Projects, Contact.
@@ -121,7 +121,7 @@ There is no build, lint, typecheck or test command to run.
 
 <a id="architecture"></a>
 
-## <img src="https://api.iconify.design/lucide/network.svg?color=%236d5ef5" width="22" height="22" alt=""> Architecture
+## <img src="https://api.iconify.design/lucide/network.svg?color=%2306B6D4" width="22" height="22" alt=""> Architecture
 
 ```mermaid
 flowchart LR
@@ -144,7 +144,7 @@ flowchart LR
 
 <a id="structure"></a>
 
-## <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%236d5ef5" width="22" height="22" alt=""> Structure
+## <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%230EA5E9" width="22" height="22" alt=""> Structure
 
 ```text
 V1-Portfolio/
@@ -158,12 +158,13 @@ V1-Portfolio/
         js/
             theme.js            Applies and saves the dark or light theme
             app.js              Comment noting that anchor scrolling is CSS-only
-        images/
+        icons/
             favicon.svg         Real favicon, white square with the logo
             favicon-32x32.png   Tab icon
             apple-touch-icon.png  iOS home screen icon
             icon-192.png        Manifest icon
             icon-512.png        Manifest icon
+        images/
             Logo.webp           Logo used in this README header
             og-image.png        1200 by 630 social card
     docs/
@@ -177,7 +178,7 @@ V1-Portfolio/
     LICENSE                     MIT license
 ```
 
-### <img src="https://api.iconify.design/lucide/file-code.svg?color=%236d5ef5" width="18" height="18" alt=""> Key files
+### <img src="https://api.iconify.design/lucide/file-code.svg?color=%23F97316" width="18" height="18" alt=""> Key files
 
 | File | What it does | Why it exists | How it connects |
 |---|---|---|---|
@@ -194,20 +195,20 @@ V1-Portfolio/
 
 <a id="tech-stack"></a>
 
-## <img src="https://api.iconify.design/lucide/layers.svg?color=%236d5ef5" width="22" height="22" alt=""> Tech stack
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%233B82F6" width="22" height="22" alt=""> Tech stack
 
 | Tool | Role |
 |---|---|
-| <img src="https://api.iconify.design/simple-icons/html5.svg?color=%236d5ef5" width="18" height="18" alt=""> **HTML5** | Page structure for every page |
-| <img src="https://api.iconify.design/simple-icons/css.svg?color=%236d5ef5" width="18" height="18" alt=""> **CSS3** | One shared stylesheet with custom properties and media queries |
-| <img src="https://api.iconify.design/simple-icons/javascript.svg?color=%236d5ef5" width="18" height="18" alt=""> **JavaScript** | Theme persistence, mobile menu, footer glow |
-| <img src="https://api.iconify.design/simple-icons/git.svg?color=%236d5ef5" width="18" height="18" alt=""> **Git** | Version control |
-| <img src="https://api.iconify.design/simple-icons/github.svg?color=%236d5ef5" width="18" height="18" alt=""> **GitHub** | Hosts the repository |
-| <img src="https://api.iconify.design/simple-icons/netlify.svg?color=%236d5ef5" width="18" height="18" alt=""> **Netlify** | Static hosting for the live site |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="20" height="20" alt="HTML5"> **HTML5** | Page structure for every page |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="20" height="20" alt="CSS3"> **CSS3** | One shared stylesheet with custom properties and media queries |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="20" height="20" alt="JavaScript"> **JavaScript** | Theme persistence, mobile menu, footer glow |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="20" height="20" alt="Git"> **Git** | Version control |
+| <img src="https://api.iconify.design/skill-icons/github-light.svg" width="20" height="20" alt="GitHub"> **GitHub** | Hosts the repository |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netlify/netlify-original.svg" width="20" height="20" alt="Netlify"> **Netlify** | Static hosting for the live site |
 
 <a id="how-it-works"></a>
 
-## <img src="https://api.iconify.design/lucide/workflow.svg?color=%236d5ef5" width="22" height="22" alt=""> How it works
+## <img src="https://api.iconify.design/lucide/workflow.svg?color=%2314B8A6" width="22" height="22" alt=""> How it works
 
 1. **Request:** the browser loads index.html. The head links the manifest, the CDN fonts and style.css. An inline style that hides the page until the scripts run holds it back, so the wrong theme never flashes.
 2. **Theme:** theme.js runs at the end of the body. It reads localStorage, then the cookie, then prefers-color-scheme, toggles `body.light-theme`, updates the theme-color meta, and saves the choice on click.
@@ -218,7 +219,7 @@ V1-Portfolio/
 
 <a id="case-study"></a>
 
-## <img src="https://api.iconify.design/lucide/book-open.svg?color=%236d5ef5" width="22" height="22" alt=""> Case study
+## <img src="https://api.iconify.design/lucide/book-open.svg?color=%2310B981" width="22" height="22" alt=""> Case study
 
 **Context:** Muhammad Tanveer Abbas, a web developer and designer, needed a personal portfolio that shows his work and contact details without a framework or a build pipeline.
 
@@ -240,7 +241,7 @@ V1-Portfolio/
 
 <a id="learnings"></a>
 
-## <img src="https://api.iconify.design/lucide/lightbulb.svg?color=%236d5ef5" width="22" height="22" alt=""> Learnings
+## <img src="https://api.iconify.design/lucide/lightbulb.svg?color=%23F97316" width="22" height="22" alt=""> Learnings
 
 | Challenge | What I learned | What I would change |
 |---|---|---|
@@ -251,7 +252,7 @@ V1-Portfolio/
 
 <a id="deployment"></a>
 
-## <img src="https://api.iconify.design/lucide/cloud-upload.svg?color=%236d5ef5" width="22" height="22" alt=""> Deployment
+## <img src="https://api.iconify.design/lucide/cloud-upload.svg?color=%230EA5E9" width="22" height="22" alt=""> Deployment
 
 The site is static, so the folder deploys as-is. It is live on Netlify:
 
@@ -269,7 +270,7 @@ Then check:
 
 <a id="limitations"></a>
 
-## <img src="https://api.iconify.design/lucide/triangle-alert.svg?color=%236d5ef5" width="22" height="22" alt=""> Limitations
+## <img src="https://api.iconify.design/lucide/triangle-alert.svg?color=%23F59E0B" width="22" height="22" alt=""> Limitations
 
 1. There is no server, database or form backend, so the contact links open email or social apps instead of sending a message in place.
 2. The Projects cards are static markup, so adding a project means editing pages/projects.html by hand.
@@ -278,26 +279,26 @@ Then check:
 
 <a id="contributing"></a>
 
-## <img src="https://api.iconify.design/lucide/git-pull-request.svg?color=%236d5ef5" width="22" height="22" alt=""> Contributing
+## <img src="https://api.iconify.design/lucide/git-pull-request.svg?color=%2322C55E" width="22" height="22" alt=""> Contributing
 
 Make one focused change per pull request. There is no automated test suite, so open every page, toggle the theme and check the Projects links before opening one. Report security issues privately to muhammadtanveerabbas.contact@gmail.com.
 
 <a id="license"></a>
 
-## <img src="https://api.iconify.design/lucide/scale.svg?color=%236d5ef5" width="22" height="22" alt=""> License
+## <img src="https://api.iconify.design/lucide/scale.svg?color=%233B82F6" width="22" height="22" alt=""> License
 
 Released under the MIT license. See [LICENSE](LICENSE).
 
 <a id="community"></a>
 
-## <img src="https://api.iconify.design/lucide/users.svg?color=%236d5ef5" width="22" height="22" alt=""> Community
+## <img src="https://api.iconify.design/lucide/users.svg?color=%2314B8A6" width="22" height="22" alt=""> Community
 
-<a href="https://github.com/MuhammadTanveerAbbas/V1-Portfolio"><img src="https://api.iconify.design/lucide/star.svg?color=%236d5ef5" width="14" height="14" alt=""> Star the repo</a> ·
-<a href="https://github.com/MuhammadTanveerAbbas/V1-Portfolio/issues"><img src="https://api.iconify.design/lucide/message-circle.svg?color=%236d5ef5" width="14" height="14" alt=""> Feature requests</a> ·
-<a href="https://github.com/MuhammadTanveerAbbas/V1-Portfolio/releases"><img src="https://api.iconify.design/lucide/rocket.svg?color=%236d5ef5" width="14" height="14" alt=""> Releases</a> ·
-<a href="https://muhammadtanveerabbas.vercel.app"><img src="https://api.iconify.design/lucide/globe.svg?color=%236d5ef5" width="14" height="14" alt=""> Website</a> ·
-<a href="https://tanveer-resume.netlify.app"><img src="https://api.iconify.design/lucide/file-text.svg?color=%236d5ef5" width="14" height="14" alt=""> Resume</a> ·
-<a href="https://github.com/muhammadtanveerabbas"><img src="https://api.iconify.design/mdi/github.svg?color=%236d5ef5" width="14" height="14" alt=""> GitHub</a> ·
-<a href="https://x.com/m_tanveerabbas"><img src="https://api.iconify.design/simple-icons/x.svg?color=%236d5ef5" width="14" height="14" alt=""> X</a> ·
-<a href="https://linkedin.com/in/muhammadtanveerabbas"><img src="https://api.iconify.design/mdi/linkedin.svg?color=%236d5ef5" width="14" height="14" alt=""> LinkedIn</a> ·
-<a href="https://github.com/MuhammadTanveerAbbas/V1-Portfolio/pulls"><img src="https://api.iconify.design/lucide/code.svg?color=%236d5ef5" width="14" height="14" alt=""> Contribute</a>
+<a href="https://github.com/MuhammadTanveerAbbas/V1-Portfolio"><img src="https://api.iconify.design/lucide/star.svg?color=%23F59E0B" width="14" height="14" alt=""> Star the repo</a> ·
+<a href="https://github.com/MuhammadTanveerAbbas/V1-Portfolio/issues"><img src="https://api.iconify.design/lucide/message-circle.svg?color=%230EA5E9" width="14" height="14" alt=""> Feature requests</a> ·
+<a href="https://github.com/MuhammadTanveerAbbas/V1-Portfolio/releases"><img src="https://api.iconify.design/lucide/rocket.svg?color=%23EF4444" width="14" height="14" alt=""> Releases</a> ·
+<a href="https://muhammadtanveerabbas.vercel.app"><img src="https://api.iconify.design/lucide/globe.svg?color=%2310B981" width="14" height="14" alt=""> Website</a> ·
+<a href="https://tanveer-resume.netlify.app"><img src="https://api.iconify.design/lucide/file-text.svg?color=%23F97316" width="14" height="14" alt=""> Resume</a> ·
+<a href="https://github.com/muhammadtanveerabbas"><img src="https://api.iconify.design/skill-icons/github-light.svg" width="16" height="16" alt=""> GitHub</a> ·
+<a href="https://x.com/m_tanveerabbas"><img src="https://api.iconify.design/simple-icons/x.svg?color=%2394A3B8" width="14" height="14" alt=""> X</a> ·
+<a href="https://linkedin.com/in/muhammadtanveerabbas"><img src="https://api.iconify.design/logos/linkedin-icon.svg" width="15" height="15" alt=""> LinkedIn</a> ·
+<a href="https://github.com/MuhammadTanveerAbbas/V1-Portfolio/pulls"><img src="https://api.iconify.design/lucide/code.svg?color=%2306B6D4" width="14" height="14" alt=""> Contribute</a>

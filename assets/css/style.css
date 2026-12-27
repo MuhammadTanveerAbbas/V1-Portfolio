@@ -820,10 +820,15 @@ nav a:focus-visible {
 }
 
 /* ========== 404 Page ========== */
+#not-found {
+    min-height: 100svh;
+    padding: 2rem;
+}
+
 #not-found::before {
     content: 'PAGE\A NOT FOUND';
-    font-size: clamp(3rem, 13vw, 15rem);
-    top: 38%;
+    font-size: clamp(3rem, 13vw, 12rem);
+    top: 50%;
 }
 
 .error-content {
@@ -832,7 +837,7 @@ nav a:focus-visible {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 2rem;
+    gap: 1.5rem;
     width: 100%;
     max-width: 40rem;
     text-align: center;
@@ -862,8 +867,8 @@ nav a:focus-visible {
 }
 
 .error-actions .btn {
-    flex: 0 1 auto;
-    min-width: 11rem;
+    flex: 1 1 14rem;
+    max-width: 18rem;
 }
 
 body.light-theme .error-content .title {
@@ -1163,6 +1168,25 @@ body.light-theme .footer-up:hover {
         box-sizing: border-box;
         position: relative;
         top: -8rem;
+    }
+
+    #not-found {
+        padding: 1.5rem 1rem;
+    }
+
+    #not-found::before {
+        font-size: clamp(2.75rem, 15vw, 6rem);
+        padding: 0 1rem;
+        max-width: calc(100vw - 2rem);
+    }
+
+    .error-content .title {
+        font-size: clamp(5rem, 26vw, 8rem);
+    }
+
+    .error-actions .btn {
+        flex: 1 1 100%;
+        max-width: none;
     }
 
     .content-fit .des p {
