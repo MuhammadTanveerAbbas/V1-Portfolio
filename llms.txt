@@ -1,0 +1,20 @@
+# V1 Portfolio
+
+> Portfolio of Muhammad Tanveer Abbas, a web developer and designer building fast, responsive websites with plain HTML, CSS and JavaScript.
+
+## Pages
+
+- [Home](https://tanveer-v1-portfolio.netlify.app/): Intro, expertise and contact details.
+- [Projects](https://tanveer-v1-portfolio.netlify.app/pages/projects.html): Four selected projects: Validax, CineSearch, MacBook Animation and AI Summarizer.
+
+## About
+
+- Author: Muhammad Tanveer Abbas, web developer and designer
+- Stack: plain HTML5, CSS3 and JavaScript, with no frameworks and no build step
+- Hosting: Netlify
+
+## Links
+
+- [GitHub](https://github.com/muhammadtanveerabbas)
+- [LinkedIn](https://linkedin.com/in/muhammadtanveerabbas)
+- [X](https://x.com/m_tanveerabbas)

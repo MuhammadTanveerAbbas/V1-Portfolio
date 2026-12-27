@@ -436,11 +436,13 @@ body.light-theme .toggle-icon span {
 }
 
 /* ========== Banner ========== */
-#banner {
+#banner,
+#not-found {
     position: relative;
 }
 
-#banner::before {
+#banner::before,
+#not-found::before {
     content: 'WEBSITE\A DEVELOPER';
     position: absolute;
     top: 50%;
@@ -817,6 +819,57 @@ nav a:focus-visible {
     background: rgba(255, 255, 255, 0.14);
 }
 
+/* ========== 404 Page ========== */
+#not-found::before {
+    content: 'PAGE\A NOT FOUND';
+    font-size: clamp(3rem, 13vw, 15rem);
+    top: 38%;
+}
+
+.error-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+    max-width: 40rem;
+    text-align: center;
+}
+
+.error-content .title {
+    font-family: 'Devil Breeze', 'Brush Script MT', 'Lucida Handwriting', cursive;
+    font-size: clamp(6rem, 22vw, 14rem);
+    font-weight: bold;
+    color: #ffffff;
+    line-height: 1;
+}
+
+.error-text {
+    font-size: clamp(1rem, 2vw, 1.125rem);
+    line-height: 1.8;
+    color: #808080;
+    max-width: 34rem;
+}
+
+.error-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    width: 100%;
+}
+
+.error-actions .btn {
+    flex: 0 1 auto;
+    min-width: 11rem;
+}
+
+body.light-theme .error-content .title {
+    color: #000000;
+}
+
 /* ========== Footer ========== */
 .site-footer {
     border-top: 1px solid rgba(128, 128, 128, 0.2);
@@ -899,6 +952,41 @@ nav a:focus-visible {
 
 .footer-up:hover {
     color: #ffffff;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 1.25rem;
+    margin-top: 1rem;
+}
+
+.footer-social a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    color: #808080;
+    transition: color 0.2s ease;
+}
+
+.footer-social a:hover {
+    color: #ffffff;
+}
+
+body.light-theme .footer-social a:hover {
+    color: #000000;
+}
+
+.footer-social svg {
+    width: 20px;
+    height: 20px;
+}
+
+.footer-social a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
 }
 
 .footer-mark:focus-visible,

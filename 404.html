@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/assets/images/Logo.webp" type="image/webp" />
+    <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png" />
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="author" content="Muhammad Tanveer Abbas" />
+    <meta name="robots" content="noindex" />
+    <title>Page not found | Muhammad Tanveer Abbas</title>
+    <meta name="description" content="This page does not exist on the V1 Portfolio site. Head back home or browse the projects." />
+
+    <link rel="preconnect" href="https://fonts.cdnfonts.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/devil-breeze">
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/bimbo">
+
+    <link rel="stylesheet" href="/assets/css/style.css" />
+    <style>html{visibility:hidden;opacity:0}</style>
+</head>
+
+<body>
+    <header>
+        <div class="content-fit">
+            <div class="site-info">
+                <a href="/index.html" class="site-title">TANVEER</a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="/index.html#intro">Intro</a></li>
+                    <li><a href="/index.html#description">Expertise</a></li>
+                    <li><a href="/pages/projects.html">Projects</a></li>
+                    <li><a href="/index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <div class="toggle-icon">
+                    <span class="sun">☀</span>
+                    <span class="moon">☾</span>
+                </div>
+            </button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mini-menu" id="miniMenu">
+        <a href="/index.html#intro">Intro</a>
+        <a href="/index.html#description">Expertise</a>
+        <a href="/pages/projects.html">Projects</a>
+        <a href="/index.html#contact">Contact</a>
+    </div>
+
+    <section id="not-found" class="section">
+        <div class="content-fit">
+            <div class="error-content">
+                <h1 class="title">404</h1>
+                <p class="error-text">This page does not exist. It may have moved, or the address was mistyped.</p>
+                <div class="error-actions">
+                    <a href="/index.html" class="btn btn-preview">Back to home</a>
+                    <a href="/pages/projects.html" class="btn btn-github">Browse projects</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-fit">
+            <a href="/index.html" class="footer-mark">TANVEER</a>
+        </div>
+    </footer>
+
+    <script src="/assets/js/theme.js"></script>
+    <script>
+        document.documentElement.style.visibility = 'visible';
+        document.documentElement.style.opacity = '1';
+
+        // Mini menu
+        const menuToggle = document.getElementById('menuToggle');
+        const miniMenu = document.getElementById('miniMenu');
+
+        menuToggle.addEventListener('click', (e) => {
+            e.stopPropagation();
+            miniMenu.classList.toggle('active');
+            menuToggle.classList.toggle('open');
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!miniMenu.contains(e.target) && !menuToggle.contains(e.target)) {
+                miniMenu.classList.remove('active');
+                menuToggle.classList.remove('open');
+            }
+        });
+
+        miniMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                miniMenu.classList.remove('active');
+                menuToggle.classList.remove('open');
+            });
+        });
+
+        // Footer wordmark glow follows the pointer
+        document.querySelectorAll('.footer-mark').forEach(mark => {
+            mark.addEventListener('pointermove', (e) => {
+                const r = mark.getBoundingClientRect();
+                const mx = ((e.clientX - r.left) / r.width * 100).toFixed(0) + '%';
+                const my = ((e.clientY - r.top) / r.height * 100).toFixed(0) + '%';
+                if (mx !== mark.dataset.mx) mark.style.setProperty('--mx', mark.dataset.mx = mx);
+                if (my !== mark.dataset.my) mark.style.setProperty('--my', mark.dataset.my = my);
+            });
+        });
+    </script>
+</body>
+
+</html>
